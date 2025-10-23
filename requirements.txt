@@ -1,0 +1,13 @@
+# 카카오와 통신할 쉬운 서버 도구
+flask
+# 랭체인 (LLM+RAG 핵심 도구)
+langchain
+langchain-openai
+langchain-community
+# ChromaDB (참고서 읽는 도구)
+chromadb
+# 환경변수 로드용
+python-dotenv
+
+langchain-pinecone
+pinecone-client
